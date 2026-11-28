@@ -9,7 +9,7 @@ This repository documents my learning path in Google Analytics 4, Google Tag Man
 I run a short-form video project ([@USPBLE on YouTube](https://www.youtube.com/@USPBLE)) that generated 72,000+ organic views across 30 videos, analyzed through YouTube Studio retention data, CTR, and Google Trends keyword research. This repo is where I formalize that analytical instinct into hard technical skills.
 
 ## 🛠️ What's here
-
+- **[Flipping the narrative](flipping-the-narrative/)**: campaign case study (UPDATE × Kim Kardashian vs. Fenty Skin × A$AP Rocky) with Google Trends and Instagram data
 - **SQL queries** — practice queries and marketing-data exercises (SQLBolt, Kaggle Intro to SQL, BigQuery)
 - **Dashboards** — Looker Studio reports connected to GA4 demo data
 - **Case studies** — retention and ad-creative analysis (PDFs, linked from LinkedIn)
